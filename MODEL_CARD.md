@@ -88,5 +88,3 @@ The dataset is synthetic and contains no personal records. Nonetheless, responsi
 LLM assistance was used to compare candidates and reflect on decisions, not as a substitute for measured objective values or numerical GP computations. The final selection remains subject to human review. In real engineering applications, safety constraints, operational validity, independent validation and domain-expert approval would be necessary before implementing any optimised configuration.
 
 This card is sufficient to explain the approach at a high level, but reproducibility would improve with versioned notebooks, raw query logs, exact configuration grids and weights, calibration thresholds, seeds, package versions and archived candidate tables. These details should accompany the documentation; they should not be inferred from a narrative alone.
-
-**Framework:** Module 21, [Mini-lesson 21.2 — Analysing a model card](https://classroom.emeritus.org/courses/18642/pages/mini-lesson-21-dot-2-analysing-a-model-card); project README, Capstone Project FAQs and recorded round-ten diagnostics.
