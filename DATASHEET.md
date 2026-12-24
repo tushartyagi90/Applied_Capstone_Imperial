@@ -72,5 +72,3 @@ The programme's redistribution licence for starter files and returned outputs ha
 I maintain the notebooks, data records and this datasheet. Future results should be appended rather than overwritten; corrections should be recorded with provenance and dates. For reproducibility, I should retain original exports, exact query strings, model configurations, random seeds, dependency versions and the corresponding Git commit. The datasheet should be updated when new outcomes, corrections or methodological changes occur.
 
 See also: [Model card](MODEL_CARD.md).
-
-**Framework:** Module 21, [Mini-lesson 21.1 — Developing a datasheet](https://classroom.emeritus.org/courses/18642/pages/mini-lesson-21-dot-1-developing-a-datasheet); project README and Capstone Project FAQs.
