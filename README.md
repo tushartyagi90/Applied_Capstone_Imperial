@@ -1,5 +1,4 @@
 # Applied_Capstone_Imperial
-## Capstone project for the professional certification in AI and ML by Imperial College. This demonstrates application of ML techniques on real world problems.
 ### Bayesian Black-Box Optimisation
 #### Project overview
 This project involves eight black-box functions whose mathematical expressions and gradients are unknown. Given a small initial dataset for each function, the task is to choose new inputs that maximise their outputs. The central idea is to fit a surrogate model to observed input-output pairs and use its predictions and uncertainty estimates to decide which point to evaluate next. This is useful in real-world machine learning and engineering when experiments, simulations, or hyperparameter evaluations are costly and exhaustive search is impractical.
